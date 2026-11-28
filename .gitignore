@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+.pnp*
+
+# next / build
+.next/
+out/
+build/
+next-env.d.ts
+
+# testing
+coverage/
+
+# env (never commit real values)
+.env
+.env*.local
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+.vercel
+
+# logs
+*.log
+npm-debug.log*
+
+# test and lint artifacts
+test-results/
+playwright-report/
+blob-report/
+.eslintcache
+coverage/
+
+# editors and local tooling
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.claude/settings.local.json
+.claude/worktrees/
